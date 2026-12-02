@@ -6,3 +6,5 @@
   repo: byoxp/grep
 - id: httpd
   repo: byoxp/httpd
+- id: git
+  repo: byoxp/git
