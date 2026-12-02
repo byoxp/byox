@@ -1,0 +1,6 @@
+# BYOX カタログ index（仕様: specs/course-yaml.md）
+# 並び順 = カタログの表示順
+- id: shell
+  repo: byoxp/shell
+- id: httpd
+  repo: byoxp/httpd
