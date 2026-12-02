@@ -2,5 +2,7 @@
 # 並び順 = カタログの表示順
 - id: shell
   repo: byoxp/shell
+- id: grep
+  repo: byoxp/grep
 - id: httpd
   repo: byoxp/httpd
