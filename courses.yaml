@@ -8,3 +8,5 @@
   repo: byoxp/httpd
 - id: git
   repo: byoxp/git
+- id: database
+  repo: byoxp/database
